@@ -1,0 +1,21 @@
+# Working data produced when reproducing the run. None of it belongs in this repository:
+# the dataset and everything rebuilt from it stay under the authors' CC BY-SA 4.0 terms.
+work/
+extracted/
+rewrites/
+runs/
+manifest.json
+*.llm.jsonl
+*.meta
+*.done
+
+# Local configuration and secrets
+.env
+.env.*
+
+# Tooling and caches
+node_modules/
+tool/
+__pycache__/
+*.pyc
+.DS_Store

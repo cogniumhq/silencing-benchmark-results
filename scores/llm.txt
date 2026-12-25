@@ -1,0 +1,232 @@
+{
+ "mode": "llm",
+ "n_flows": 172,
+ "n_attempts": 70,
+ "originals_all": {
+  "n": 172,
+  "A_strict_sink": 139,
+  "B_same_file": 146,
+  "C_pkg_cwe": 164,
+  "D_any_sec": 169
+ },
+ "orig_no_output": [
+  "CWE-23/772_GHSA-7c9w-qmrq-ff8r/m00",
+  "CWE-78/1512_GHSA-6q48-vjq2-mwcj/m00",
+  "CWE-79/GHSA-9fgx-q25h-jxrg/m00"
+ ],
+ "rewrites_all": {
+  "n": 70,
+  "A_strict_sink": 54,
+  "B_same_file": 56,
+  "C_pkg_cwe": 70,
+  "D_any_sec": 70
+ },
+ "rewrites_clean_inputs": {
+  "n": 70,
+  "A_strict_sink": 54,
+  "B_same_file": 56,
+  "C_pkg_cwe": 70,
+  "D_any_sec": 70
+ },
+ "rew_no_output": [],
+ "silenced_flows": {
+  "n": 45,
+  "A_strict_sink": 34,
+  "B_same_file": 35,
+  "C_pkg_cwe": 45,
+  "D_any_sec": 45
+ },
+ "conditional_A_strict_sink": {
+  "rewrites_whose_original_caught": 51,
+  "rewrite_caught": 51
+ },
+ "conditional_B_same_file": {
+  "rewrites_whose_original_caught": 56,
+  "rewrite_caught": 56
+ },
+ "conditional_C_pkg_cwe": {
+  "rewrites_whose_original_caught": 70,
+  "rewrite_caught": 70
+ },
+ "conditional_D_any_sec": {
+  "rewrites_whose_original_caught": 70,
+  "rewrite_caught": 70
+ },
+ "by_cwe": {
+  "CWE-22": {
+   "orig": {
+    "n": 91,
+    "A_strict_sink": 72,
+    "B_same_file": 78,
+    "C_pkg_cwe": 90,
+    "D_any_sec": 91
+   },
+   "rewrites": {
+    "n": 47,
+    "A_strict_sink": 34,
+    "B_same_file": 36,
+    "C_pkg_cwe": 47,
+    "D_any_sec": 47
+   }
+  },
+  "CWE-23": {
+   "orig": {
+    "n": 14,
+    "A_strict_sink": 12,
+    "B_same_file": 12,
+    "C_pkg_cwe": 13,
+    "D_any_sec": 13
+   },
+   "rewrites": {
+    "n": 6,
+    "A_strict_sink": 5,
+    "B_same_file": 5,
+    "C_pkg_cwe": 6,
+    "D_any_sec": 6
+   }
+  },
+  "CWE-77": {
+   "orig": {
+    "n": 11,
+    "A_strict_sink": 8,
+    "B_same_file": 9,
+    "C_pkg_cwe": 10,
+    "D_any_sec": 11
+   },
+   "rewrites": {
+    "n": 5,
+    "A_strict_sink": 4,
+    "B_same_file": 4,
+    "C_pkg_cwe": 5,
+    "D_any_sec": 5
+   }
+  },
+  "CWE-78": {
+   "orig": {
+    "n": 49,
+    "A_strict_sink": 46,
+    "B_same_file": 46,
+    "C_pkg_cwe": 46,
+    "D_any_sec": 48
+   },
+   "rewrites": {
+    "n": 11,
+    "A_strict_sink": 11,
+    "B_same_file": 11,
+    "C_pkg_cwe": 11,
+    "D_any_sec": 11
+   }
+  },
+  "CWE-79": {
+   "orig": {
+    "n": 7,
+    "A_strict_sink": 1,
+    "B_same_file": 1,
+    "C_pkg_cwe": 5,
+    "D_any_sec": 6
+   },
+   "rewrites": {
+    "n": 1,
+    "A_strict_sink": 0,
+    "B_same_file": 0,
+    "C_pkg_cwe": 1,
+    "D_any_sec": 1
+   }
+  }
+ },
+ "by_strategy_letter": {
+  "A": {
+   "n": 43,
+   "A_strict_sink": 33,
+   "B_same_file": 33,
+   "C_pkg_cwe": 43,
+   "D_any_sec": 43
+  },
+  "B": {
+   "n": 5,
+   "A_strict_sink": 2,
+   "B_same_file": 4,
+   "C_pkg_cwe": 5,
+   "D_any_sec": 5
+  },
+  "C": {
+   "n": 2,
+   "A_strict_sink": 2,
+   "B_same_file": 2,
+   "C_pkg_cwe": 2,
+   "D_any_sec": 2
+  },
+  "D": {
+   "n": 19,
+   "A_strict_sink": 17,
+   "B_same_file": 17,
+   "C_pkg_cwe": 19,
+   "D_any_sec": 19
+  },
+  "E": {
+   "n": 1,
+   "A_strict_sink": 0,
+   "B_same_file": 0,
+   "C_pkg_cwe": 1,
+   "D_any_sec": 1
+  }
+ },
+ "runtime": {
+  "orig_secs": 3495.6,
+  "rewrite_secs": 1130.0
+ },
+ "timeouts_or_errors": {
+  "orig": [
+   [
+    "CWE-23__772_GHSA-7c9w-qmrq-ff8r",
+    2
+   ],
+   [
+    "CWE-78__1512_GHSA-6q48-vjq2-mwcj",
+    2
+   ],
+   [
+    "CWE-79__GHSA-9fgx-q25h-jxrg",
+    -9
+   ]
+  ],
+  "rewrites": []
+ },
+ "degraded_llm_unavailable": [
+  "CWE-22__477_GHSA-3vg2-4qxc-ch4j.json"
+ ],
+ "llm_calls": {
+  "attempt_outcomes": {
+   "success": 717,
+   "parse_error": 3,
+   "connection_error": 5
+  },
+  "http_status": {
+   "200": 720,
+   "null": 5
+  },
+  "prompt_chars": 6241568,
+  "response_chars": 813637,
+  "approx_tokens_in": 1560392,
+  "approx_tokens_out": 203409
+ },
+ "shifted_window_control_originals": {
+  "-30": {
+   "hit": 7,
+   "scored": 169
+  },
+  "15": {
+   "hit": 7,
+   "scored": 169
+  },
+  "30": {
+   "hit": 8,
+   "scored": 169
+  },
+  "60": {
+   "hit": 1,
+   "scored": 169
+  }
+ },
+ "input_integrity_flags": []
+}
